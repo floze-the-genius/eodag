@@ -3,6 +3,18 @@ Release history
 ===============
 
 
+v4.6.0 (2026-08-13)
+===================
+
+Continuous Integration
+----------------------
+
+* Tox and uv conf cleanup (`#2300`_, `8f6e915`_)
+
+.. _#2300: https://github.com/CS-SI/eodag/pull/2300
+.. _8f6e915: https://github.com/CS-SI/eodag/commit/8f6e915d831f73effabe139ca828f89f718c3008
+
+
 v4.6.0 (2026-08-11)
 ===================
 
